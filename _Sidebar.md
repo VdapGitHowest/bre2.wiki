@@ -1,4 +1,4 @@
 My NAV
--[[home]]
--Socials
--[[contact]]
+- [[home]]
+- Socials
+- [[contact]]
