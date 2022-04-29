@@ -8,5 +8,5 @@ Link naar <http://www.graduaatprogrammeren.be>
 
 [[contact]]
 
-[[klikbare tekst|contact#landing]]
+[[Klik hier voor contact|contact#This is the contactpage]]
 
