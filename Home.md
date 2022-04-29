@@ -8,3 +8,5 @@ Link naar <http://www.graduaatprogrammeren.be>
 
 [[contact]]
 
+[[klikbare tekst|contact#landing]]
+
